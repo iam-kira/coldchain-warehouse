@@ -1,0 +1,9 @@
+device_id,ts,temp_c,door_open,seq
+freezer-00,2026-12-10 00:00:00,-20.1,false,1
+freezer-00,2026-12-10 00:10:00,-19.8,false,2
+freezer-00,2026-12-10 12:00:00,-14.2,true,3
+freezer-00,2026-12-10 12:10:00,-13.9,true,4
+freezer-01,2026-12-10 00:00:00,-17.0,false,5
+freezer-01,2026-12-10 06:00:00,-16.5,false,6
+freezer-02,2026-12-10 00:00:00,-19.0,false,7
+freezer-02,2026-12-10 12:00:00,-15.0,true,8

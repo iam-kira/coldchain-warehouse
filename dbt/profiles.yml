@@ -1,0 +1,21 @@
+# Local runs use DuckDB (no account, no setup). The Snowflake target is the same
+# models + tests — swapping `target: snowflake` and filling the env vars is all it takes.
+coldchain:
+  target: duckdb
+  outputs:
+    duckdb:
+      type: duckdb
+      path: "{{ env_var('DBT_DUCKDB_PATH', 'coldchain.duckdb') }}"
+      threads: 4
+
+    # Uncomment and `target: snowflake` once you have a Snowflake trial. Same SQL.
+    # snowflake:
+    #   type: snowflake
+    #   account: "{{ env_var('SNOWFLAKE_ACCOUNT') }}"
+    #   user: "{{ env_var('SNOWFLAKE_USER') }}"
+    #   password: "{{ env_var('SNOWFLAKE_PASSWORD') }}"
+    #   role: "{{ env_var('SNOWFLAKE_ROLE', 'TRANSFORM') }}"
+    #   database: COLDCHAIN
+    #   warehouse: "{{ env_var('SNOWFLAKE_WAREHOUSE', 'COMPUTE_WH') }}"
+    #   schema: MARTS
+    #   threads: 4

@@ -1,0 +1,10 @@
+*.duckdb
+dbt/target/
+dbt/dbt_packages/
+dbt/logs/
+.venv/
+__pycache__/
+*.pyc
+airflow.cfg
+airflow.db
+logs/

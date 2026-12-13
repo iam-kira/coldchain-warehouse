@@ -1,0 +1,26 @@
+version: 2
+
+models:
+  - name: daily_device_temps
+    description: Daily per-device temperature rollup with breach counts.
+    columns:
+      - name: device_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('stg_devices')
+              field: device_id
+      - name: day
+        tests: [not_null]
+      - name: customer
+        tests: [not_null]
+      - name: n_readings
+        tests: [not_null]
+
+  - name: device_breaches
+    description: Days a device ran warmer than its threshold.
+    columns:
+      - name: device_id
+        tests: [not_null]
+      - name: breach_readings
+        tests: [not_null]

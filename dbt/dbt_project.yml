@@ -1,0 +1,15 @@
+name: coldchain
+version: "0.1.0"
+config-version: 2
+
+profile: coldchain
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+
+models:
+  coldchain:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table

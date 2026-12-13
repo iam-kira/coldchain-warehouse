@@ -1,0 +1,4 @@
+device_id,site,customer,threshold_c
+freezer-00,site-A,Acme Foods,-16
+freezer-01,site-A,Acme Foods,-16
+freezer-02,site-B,Globex Grocers,-18

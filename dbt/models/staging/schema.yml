@@ -1,0 +1,20 @@
+version: 2
+
+models:
+  - name: stg_devices
+    description: One row per device, with its site, customer and breach threshold.
+    columns:
+      - name: device_id
+        tests: [not_null, unique]
+
+  - name: stg_readings
+    description: Cleaned sensor readings.
+    columns:
+      - name: seq
+        tests: [not_null, unique]
+      - name: device_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('stg_devices')
+              field: device_id
